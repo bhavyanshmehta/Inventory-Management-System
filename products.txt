@@ -1,0 +1,24 @@
+101
+Mac Book Air M1
+MACBOOK
+85000.0
+5
+Apple
+102
+Victus
+Gaming Laptop
+50000.0
+10
+HP
+103
+Acer
+Gaming Laptop
+70000.0
+10
+Happy Electronics
+104
+Mouse
+Computer components
+120.0
+100
+Anshu
